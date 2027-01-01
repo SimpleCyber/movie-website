@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- High-contrast obsidian squircle for both light & dark browser tabs -->
+  <rect width="64" height="64" rx="16" fill="#0D0F17" />
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="15.25" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5" />
+
+  <!-- Angled cinema clapper bar -->
+  <g transform="rotate(-10 14 23)">
+    <rect x="14" y="14" width="36" height="8" rx="2.5" fill="#E50914" />
+    <path d="M21 14H25.5L22.5 22H18L21 14Z" fill="#FFFFFF" />
+    <path d="M32 14H36.5L33.5 22H29L32 14Z" fill="#FFFFFF" />
+    <path d="M43 14H47.5L44.5 22H40L43 14Z" fill="#FFFFFF" />
+  </g>
+
+  <!-- Main slate body -->
+  <rect x="14" y="25" width="36" height="25" rx="5" fill="#FFFFFF" />
+
+  <!-- Centered play triangle -->
+  <path
+    d="M28.5 31.8C28.5 30.8 29.6 30.2 30.4 30.7L38.6 36.1C39.3 36.6 39.3 37.7 38.6 38.2L30.4 43.6C29.6 44.1 28.5 43.5 28.5 42.5V31.8Z"
+    fill="#E50914"
+  />
+</svg>
