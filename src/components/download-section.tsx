@@ -29,15 +29,29 @@ export default function DownloadSection() {
             Download the app now to watch trailers and stream movies, series, and TV shows for free
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center flex-wrap">
             <a
-              href="/movieApp1.apk"
-              download="movieApp1.apk"
+              href="/movieapp2.apk"
+              download="movieapp2.apk"
               className="flex items-center gap-3 px-8 py-4 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105"
               style={{ backgroundColor: "#ac7ffe", color: "white" }}
             >
               <Download className="w-5 h-5" />
-              Download APK
+              Download APK 2 (Latest)
+            </a>
+
+            <a
+              href="/movieApp1.apk"
+              download="movieApp1.apk"
+              className="flex items-center gap-3 px-8 py-4 rounded-xl font-semibold transition-all duration-300 border hover:scale-105"
+              style={{
+                backgroundColor: theme === "dark" ? "#030014" : "#ffffff",
+                borderColor: theme === "dark" ? "#221f3d" : "#ac7ffe",
+                color: theme === "dark" ? "#d6c7ff" : "#ac7ffe",
+              }}
+            >
+              <Download className="w-5 h-5" />
+              Download APK 1
             </a>
 
             <a
@@ -54,6 +68,36 @@ export default function DownloadSection() {
               <Github className="w-5 h-5" />
               View Source Code
             </a>
+          </div>
+
+          <div
+            className="rounded-xl p-5 max-w-2xl mx-auto border text-left"
+            style={{
+              backgroundColor: theme === "dark" ? "rgba(3, 0, 20, 0.5)" : "rgba(255, 255, 255, 0.9)",
+              borderColor: theme === "dark" ? "#221f3d" : "#e5e7eb",
+            }}
+          >
+            <h3 className="text-base font-semibold mb-3 font-poppins" style={{ color: "#ac7ffe" }}>
+              APK Download Directories
+            </h3>
+            <div className="space-y-2 text-sm" style={{ color: theme === "dark" ? "#9ca4ab" : "#6b7280" }}>
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="font-medium" style={{ color: theme === "dark" ? "#d6c7ff" : "#030014" }}>
+                  APK 2 (Latest):
+                </span>
+                <a href="/movieapp2.apk" download="movieapp2.apk" className="font-mono hover:underline" style={{ color: "#ac7ffe" }}>
+                  public/movieapp2.apk (/movieapp2.apk)
+                </a>
+              </div>
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="font-medium" style={{ color: theme === "dark" ? "#d6c7ff" : "#030014" }}>
+                  APK 1:
+                </span>
+                <a href="/movieApp1.apk" download="movieApp1.apk" className="font-mono hover:underline" style={{ color: "#ac7ffe" }}>
+                  public/movieApp1.apk (/movieApp1.apk)
+                </a>
+              </div>
+            </div>
           </div>
 
           <div

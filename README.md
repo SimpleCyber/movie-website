@@ -12,10 +12,14 @@ App : Created with the react native using the tmdb api to showcase the Movies de
 
 ### ⬇️ Download the App
 
+Choose whichever APK version fits your requirement:
+
 - **Website:** [https://movie404.vercel.app/](https://movie404.vercel.app/)
-- **Direct APK Download (GitHub):** [Download movieApp1.apk](https://github.com/SimpleCyber/movie-website/raw/main/public/movieApp1.apk)
-- **Direct APK Download (Website):** [Download movieApp1.apk](https://movie404.vercel.app/movieApp1.apk)
-- **Local Repo File:** [`public/movieApp1.apk`](./public/movieApp1.apk)
+
+| Version | Direct Download (GitHub) | Direct Download (Website) | Local Repo Directory |
+|---------|--------------------------|---------------------------|----------------------|
+| **APK 2 (Latest)** | [Download movieapp2.apk](https://github.com/SimpleCyber/movie-website/raw/main/public/movieapp2.apk) | [Download movieapp2.apk](https://movie404.vercel.app/movieapp2.apk) | [`public/movieapp2.apk`](./public/movieapp2.apk) |
+| **APK 1** | [Download movieApp1.apk](https://github.com/SimpleCyber/movie-website/raw/main/public/movieApp1.apk) | [Download movieApp1.apk](https://movie404.vercel.app/movieApp1.apk) | [`public/movieApp1.apk`](./public/movieApp1.apk) |
 ---
 
 #### ✅ **Phase 1: Setup & Configuration**
