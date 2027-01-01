@@ -12,18 +12,18 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: "MovieApp - Discover Movies & Build Your Watchlist",
+  title: "MovieApp - Watch Movies, Series & TV Shows for Free",
   description:
-    "Transform the way you discover and save movies. Built with React Native, featuring TMDB API integration, personalized recommendations, and seamless watchlist management.",
-  keywords: "movie app, react native, tmdb api, movie recommendations, watchlist, mobile app",
+    "Watch trailers and stream movies, series, and TV shows for free. Built with React Native, featuring TMDB API integration, personalized recommendations, and seamless watchlist management.",
+  keywords: "movie app, free movies, tv shows, series, trailers, react native, tmdb api, watchlist, mobile app",
   authors: [{ name: "Satyam Yadav" }],
   icons: {
     icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
     shortcut: "/favicon.svg",
   },
   openGraph: {
-    title: "MovieApp - Discover Movies & Build Your Watchlist",
-    description: "Transform the way you discover and save movies with our React Native app.",
+    title: "MovieApp - Watch Movies, Series & TV Shows for Free",
+    description: "Watch trailers and stream movies, series, and TV shows for free with our React Native app.",
     type: "website",
   },
 }

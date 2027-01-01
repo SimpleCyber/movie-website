@@ -23,10 +23,10 @@ export default function DownloadSection() {
             className="text-3xl sm:text-4xl font-bold font-poppins"
             style={{ color: theme === "dark" ? "#d6c7ff" : "#030014" }}
           >
-            Ready to Discover Amazing Movies?
+            Ready to Watch Everything for Free?
           </h2>
           <p className="text-xl" style={{ color: theme === "dark" ? "#9ca4ab" : "#6b7280" }}>
-            Download the app now and start building your perfect watchlist
+            Download the app now to watch trailers and stream movies, series, and TV shows for free
           </p>
 
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">

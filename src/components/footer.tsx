@@ -51,8 +51,8 @@ export default function Footer() {
               </span>
             </Link>
             <p style={{ color: theme === "dark" ? "#9ca4ab" : "#6b7280" }}>
-              Transform the way you discover and save movies with our React
-              Native app featuring TMDB API integration.
+              Watch trailers and stream movies, series, and TV shows for free
+              with our React Native app featuring TMDB API integration.
             </p>
           </div>
 

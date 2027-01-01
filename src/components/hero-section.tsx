@@ -6,11 +6,11 @@ import { useTheme } from "next-themes"
 import RotatingPhone from "./rotating-phone"
 
 const features = [
-  "Browse trending movies",
+  "Browse trending movies, series & TV shows",
+  "Watch trailers right before you stream",
+  "Watch movies, series & TV shows for free",
   "Search, view details, and save to watchlist",
-  "Watch trailer here, before watching movies",
   "Profile with login/logout",
-
 ]
 
 export default function HeroSection() {
@@ -33,8 +33,8 @@ export default function HeroSection() {
           <div className="space-y-8">
             <div className="space-y-6">
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight font-poppins">
-                <span style={{ color: theme === "dark" ? "#d6c7ff" : "#030014" }}>Discover Movies with </span>
-                <span className="gradient-text">Smart Recommendations</span>
+                <span style={{ color: theme === "dark" ? "#d6c7ff" : "#030014" }}>Watch Movies, Series & TV Shows </span>
+                <span className="gradient-text">for Free</span>
               </h1>
 
               {/* Animated Features List */}

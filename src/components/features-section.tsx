@@ -7,27 +7,30 @@ const features = [
   {
     icon: Search,
     title: "Smart Search",
-    description: "Search movies via TMDB API with intelligent recommendations based on your preferences.",
+    description:
+      "Search movies, series, and TV shows via TMDB API with intelligent recommendations based on your preferences.",
   },
   {
     icon: Heart,
     title: "Save & Watchlist",
-    description: "Save your favorite movies and create custom watchlists with Appwrite database integration.",
+    description:
+      "Save your favorite movies, series, and TV shows and create custom watchlists with Appwrite database integration.",
   },
   {
     icon: Play,
-    title: "Movie Details & Trailers",
-    description: "Get detailed movie information including posters, trailers, and comprehensive descriptions.",
+    title: "Watch Trailers & Stream Free",
+    description:
+      "Watch trailers first, then stream movies, series, and TV shows anytime—all completely free.",
   },
   {
     icon: User,
     title: "Profile Management",
-    description: "Login/logout functionality with personalized notes and custom movie lists.",
+    description: "Login/logout functionality with personalized notes and custom watchlists.",
   },
   {
     icon: Database,
     title: "Cloud Storage",
-    description: "Your saved movies are stored securely in the cloud using Appwrite database.",
+    description: "Your saved movies and shows are stored securely in the cloud using Appwrite database.",
   },
   {
     icon: Smartphone,
@@ -47,11 +50,11 @@ export default function FeaturesSection() {
             className="text-3xl sm:text-4xl font-bold mb-4 font-poppins"
             style={{ color: theme === "dark" ? "#d6c7ff" : "#030014" }}
           >
-            Powerful Features for Movie Lovers
+            Powerful Features for Movie & TV Lovers
           </h2>
           <p className="text-xl max-w-3xl mx-auto" style={{ color: theme === "dark" ? "#9ca4ab" : "#6b7280" }}>
-            Built with cutting-edge technologies including React Native, Expo, NativeWind, Appwrite, and TMDB API for
-            the ultimate movie discovery experience.
+            Built with cutting-edge technologies including React Native, Expo, NativeWind, Appwrite, and TMDB API to
+            watch trailers, movies, series, and TV shows for free.
           </p>
         </div>
 
