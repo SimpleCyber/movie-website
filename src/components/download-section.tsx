@@ -6,12 +6,6 @@ import { useTheme } from "next-themes"
 export default function DownloadSection() {
   const { theme } = useTheme()
 
-  const handleDownload = () => {
-    // Direct download URL for the APK file
-    const downloadUrl = "https://github.com/SimpleCyber/Movie-App/raw/main/movieApp.apk"
-    window.open(downloadUrl, "_blank")
-  }
-
   return (
     <section
       id="download"
@@ -36,14 +30,15 @@ export default function DownloadSection() {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
-            <button
-              onClick={handleDownload}
+            <a
+              href="/movieApp1.apk"
+              download="movieApp1.apk"
               className="flex items-center gap-3 px-8 py-4 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105"
               style={{ backgroundColor: "#ac7ffe", color: "white" }}
             >
               <Download className="w-5 h-5" />
               Download APK
-            </button>
+            </a>
 
             <a
               href="https://github.com/SimpleCyber/Movie-App"

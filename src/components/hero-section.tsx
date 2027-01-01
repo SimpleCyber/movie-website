@@ -25,12 +25,6 @@ export default function HeroSection() {
     })
   }, [])
 
-  const handleDownload = () => {
-    // Direct download URL for the APK file
-    const downloadUrl = "https://github.com/SimpleCyber/Movie-App/raw/main/movieApp.apk"
-    window.open(downloadUrl, "_blank")
-  }
-
   return (
     <section className="min-h-screen pt-16" style={{ backgroundColor: theme === "dark" ? "#030014" : "#ffffff" }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
@@ -75,14 +69,15 @@ export default function HeroSection() {
             </div>
 
             {/* Download Button */}
-            <button
-              onClick={handleDownload}
-              className="flex items-center gap-3 px-8 py-4 text-lg font-semibold rounded-xl transition-all duration-300 transform hover:scale-105 group"
+            <a
+              href="/movieApp1.apk"
+              download="movieApp1.apk"
+              className="inline-flex items-center gap-3 px-8 py-4 text-lg font-semibold rounded-xl transition-all duration-300 transform hover:scale-105 group"
               style={{ backgroundColor: "#ac7ffe", color: "white" }}
             >
               <Download className="w-5 h-5 group-hover:animate-bounce" />
               Download APK
-            </button>
+            </a>
 
             {/* Rating */}
             <div
