@@ -1,6 +1,6 @@
 "use client"
 
-import { Search, Heart, Play, User, Database, Smartphone } from "lucide-react"
+import { Search, Heart, Play, Globe, Database, Smartphone } from "lucide-react"
 import { useTheme } from "next-themes"
 
 const features = [
@@ -20,12 +20,12 @@ const features = [
     icon: Play,
     title: "Watch Trailers & Stream Free",
     description:
-      "Watch trailers first, then stream movies, series, and TV shows anytime—all completely free.",
+      "Watch trailers first, then stream movies, web series, and TV shows anytime—all completely free.",
   },
   {
-    icon: User,
-    title: "Profile Management",
-    description: "Login/logout functionality with personalized notes and custom watchlists.",
+    icon: Globe,
+    title: "Watch in Any Language",
+    description: "Explore and stream movies, web series, and TV shows across any language effortlessly.",
   },
   {
     icon: Database,

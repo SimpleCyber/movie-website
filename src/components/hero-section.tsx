@@ -6,11 +6,10 @@ import { useTheme } from "next-themes"
 import RotatingPhone from "./rotating-phone"
 
 const features = [
-  "Browse trending movies, series & TV shows",
+  "Watch movies, web series & TV shows for free",
+  "Stream in any language you prefer",
   "Watch trailers right before you stream",
-  "Watch movies, series & TV shows for free",
-  "Search, view details, and save to watchlist",
-  "Profile with login/logout",
+  "Browse trending titles & save to watchlist",
 ]
 
 export default function HeroSection() {
@@ -70,32 +69,17 @@ export default function HeroSection() {
 
             {/* Download Button */}
             <div className="space-y-3">
-              <div className="flex flex-wrap items-center gap-4">
-                <a
-                  href="https://github.com/SimpleCyber/movie-website/releases/download/Movie/movieapp2.apk"
-                  download="movieapp2.apk"
-                  className="inline-flex items-center gap-3 px-8 py-4 text-lg font-semibold rounded-xl transition-all duration-300 transform hover:scale-105 group"
-                  style={{ backgroundColor: "#ac7ffe", color: "white" }}
-                >
-                  <Download className="w-5 h-5 group-hover:animate-bounce" />
-                  Download APK 2
-                </a>
-                <a
-                  href="/movieApp1.apk"
-                  download="movieApp1.apk"
-                  className="inline-flex items-center gap-2 px-6 py-4 text-base font-semibold rounded-xl transition-all duration-300 border hover:scale-105"
-                  style={{
-                    backgroundColor: theme === "dark" ? "rgba(34, 31, 61, 0.5)" : "#ffffff",
-                    borderColor: theme === "dark" ? "#221f3d" : "#ac7ffe",
-                    color: theme === "dark" ? "#d6c7ff" : "#7c3aed",
-                  }}
-                >
-                  <Download className="w-4 h-4" />
-                  Download APK 1
-                </a>
-              </div>
+              <a
+                href="https://github.com/SimpleCyber/movie-website/releases/download/movie3/movieapk3.apk"
+                download="movieapk3.apk"
+                className="inline-flex items-center gap-3 px-8 py-4 text-lg font-semibold rounded-xl transition-all duration-300 transform hover:scale-105 group"
+                style={{ backgroundColor: "#ac7ffe", color: "white" }}
+              >
+                <Download className="w-5 h-5 group-hover:animate-bounce" />
+                Download APK (Latest Release)
+              </a>
               <p className="text-sm" style={{ color: theme === "dark" ? "#9ca4ab" : "#6b7280" }}>
-                APK 2 directory:{" "}
+                Latest release:{" "}
                 <code
                   className="px-2 py-0.5 rounded font-mono text-xs"
                   style={{
@@ -103,19 +87,8 @@ export default function HeroSection() {
                     color: theme === "dark" ? "#d6c7ff" : "#4b5563",
                   }}
                 >
-                  public/movieapp2.apk
-                </code>{" "}
-                (URL:{" "}
-                <code
-                  className="px-2 py-0.5 rounded font-mono text-xs"
-                  style={{
-                    backgroundColor: theme === "dark" ? "rgba(34, 31, 61, 0.8)" : "#f3f4f6",
-                    color: theme === "dark" ? "#d6c7ff" : "#4b5563",
-                  }}
-                >
-                  /movieapp2.apk
+                  releases/download/movie3/movieapk3.apk
                 </code>
-                )
               </p>
             </div>
 
