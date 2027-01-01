@@ -72,7 +72,7 @@ export default function HeroSection() {
             <div className="space-y-3">
               <div className="flex flex-wrap items-center gap-4">
                 <a
-                  href="/movieapp2.apk"
+                  href="https://github.com/SimpleCyber/movie-website/releases/download/Movie/movieapp2.apk"
                   download="movieapp2.apk"
                   className="inline-flex items-center gap-3 px-8 py-4 text-lg font-semibold rounded-xl transition-all duration-300 transform hover:scale-105 group"
                   style={{ backgroundColor: "#ac7ffe", color: "white" }}

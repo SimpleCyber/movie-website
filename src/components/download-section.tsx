@@ -31,7 +31,7 @@ export default function DownloadSection() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center flex-wrap">
             <a
-              href="/movieapp2.apk"
+              href="https://github.com/SimpleCyber/movie-website/releases/download/Movie/movieapp2.apk"
               download="movieapp2.apk"
               className="flex items-center gap-3 px-8 py-4 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105"
               style={{ backgroundColor: "#ac7ffe", color: "white" }}
@@ -85,8 +85,13 @@ export default function DownloadSection() {
                 <span className="font-medium" style={{ color: theme === "dark" ? "#d6c7ff" : "#030014" }}>
                   APK 2 (Latest):
                 </span>
-                <a href="/movieapp2.apk" download="movieapp2.apk" className="font-mono hover:underline" style={{ color: "#ac7ffe" }}>
-                  public/movieapp2.apk (/movieapp2.apk)
+                <a
+                  href="https://github.com/SimpleCyber/movie-website/releases/download/Movie/movieapp2.apk"
+                  download="movieapp2.apk"
+                  className="font-mono hover:underline break-all"
+                  style={{ color: "#ac7ffe" }}
+                >
+                  releases/download/Movie/movieapp2.apk
                 </a>
               </div>
               <div className="flex flex-wrap items-center justify-between gap-2">

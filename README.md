@@ -18,7 +18,7 @@ Choose whichever APK version fits your requirement:
 
 | Version | Direct Download (GitHub) | Direct Download (Website) | Local Repo Directory |
 |---------|--------------------------|---------------------------|----------------------|
-| **APK 2 (Latest)** | [Download movieapp2.apk](https://github.com/SimpleCyber/movie-website/raw/main/public/movieapp2.apk) | [Download movieapp2.apk](https://movie404.vercel.app/movieapp2.apk) | [`public/movieapp2.apk`](./public/movieapp2.apk) |
+| **APK 2 (Latest)** | [Download movieapp2.apk](https://github.com/SimpleCyber/movie-website/releases/download/Movie/movieapp2.apk) | [Download movieapp2.apk](https://movie404.vercel.app/movieapp2.apk) | [`public/movieapp2.apk`](./public/movieapp2.apk) |
 | **APK 1** | [Download movieApp1.apk](https://github.com/SimpleCyber/movie-website/raw/main/public/movieApp1.apk) | [Download movieApp1.apk](https://movie404.vercel.app/movieApp1.apk) | [`public/movieApp1.apk`](./public/movieApp1.apk) |
 ---
 
