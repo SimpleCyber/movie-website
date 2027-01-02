@@ -70,26 +70,15 @@ export default function HeroSection() {
             {/* Download Button */}
             <div className="space-y-3">
               <a
-                href="https://github.com/SimpleCyber/movie-website/releases/download/movie3/movieapk3.apk"
+                href="/movieapk3.apk"
                 download="movieapk3.apk"
                 className="inline-flex items-center gap-3 px-8 py-4 text-lg font-semibold rounded-xl transition-all duration-300 transform hover:scale-105 group"
                 style={{ backgroundColor: "#ac7ffe", color: "white" }}
               >
                 <Download className="w-5 h-5 group-hover:animate-bounce" />
-                Download APK (Latest Release)
+                Download APK
               </a>
-              <p className="text-sm" style={{ color: theme === "dark" ? "#9ca4ab" : "#6b7280" }}>
-                Latest release:{" "}
-                <code
-                  className="px-2 py-0.5 rounded font-mono text-xs"
-                  style={{
-                    backgroundColor: theme === "dark" ? "rgba(34, 31, 61, 0.8)" : "#f3f4f6",
-                    color: theme === "dark" ? "#d6c7ff" : "#4b5563",
-                  }}
-                >
-                  releases/download/movie3/movieapk3.apk
-                </code>
-              </p>
+              
             </div>
 
             {/* Rating */}

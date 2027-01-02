@@ -31,7 +31,7 @@ export default function DownloadSection() {
 
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
             <a
-              href="https://github.com/SimpleCyber/movie-website/releases/download/movie3/movieapk3.apk"
+              href="/movieapk3.apk"
               download="movieapk3.apk"
               className="flex items-center gap-3 px-8 py-4 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105"
               style={{ backgroundColor: "#ac7ffe", color: "white" }}
@@ -71,12 +71,12 @@ export default function DownloadSection() {
                 APK 3 (Latest):
               </span>
               <a
-                href="https://github.com/SimpleCyber/movie-website/releases/download/movie3/movieapk3.apk"
+                href="/movieapk3.apk"
                 download="movieapk3.apk"
                 className="font-mono hover:underline break-all"
                 style={{ color: "#ac7ffe" }}
               >
-                releases/download/movie3/movieapk3.apk
+                public/movieapk3.apk (/movieapk3.apk)
               </a>
             </div>
           </div>
